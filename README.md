@@ -18,7 +18,7 @@
 
 ## ⚙️ Architecture Philosophy
 
-I don't build tools. I build **systems** — interconnected, opinionated, and designed to outlast the moment they were created.
+I build **systems** — interconnected, opinionated, and designed to outlast the moment they were created.
 
 Every project I touch starts with the same question: *what is the minimal viable structure that enables maximum emergence?*
 
